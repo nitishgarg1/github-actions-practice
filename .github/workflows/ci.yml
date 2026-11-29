@@ -11,12 +11,14 @@ jobs:
        run: echo "first_step"
 
   second_job:
+   needs: [first_job]
    runs-on: ubuntu-latest
    steps:
      - name: first_step_of_second_job
        run: echo "second_step"
 
   third_job:
+   needs: [second_job]
    runs-on: ubuntu-latest
    steps:
      - name: first_step_of_third_job
