@@ -10,7 +10,14 @@ jobs:
     steps:
       - name: clone-step
         uses: actions/checkout@v4
-
-    
+      - name: Set up Python
+        uses: actions/setup-python@v7
+        with:
+          python-version: '3.13'
+      - name: install-ruff
+        run: pip install ruff
+      - name: check code
+        run : ruff check .
+  
   
    
