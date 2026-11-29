@@ -1,0 +1,26 @@
+name: ci-yaml
+
+on:
+  workflow_dispatch:
+
+jobs:
+  first_job:
+   runs-on: ubuntu-latest
+   steps:
+     - name: first_step
+       run: echo "first_step"
+
+  second_job:
+   runs-on: ubuntu-latest
+   steps:
+     - name: first_step_of_second_job
+       run: echo "second_step"
+
+  third_job:
+   runs-on: ubuntu-latest
+   steps:
+     - name: first_step_of_third_job
+       run: echo "third_step"     
+    
+
+   
