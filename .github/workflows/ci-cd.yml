@@ -1,0 +1,16 @@
+name: ci-cd
+on:
+ push:
+  paths: "*.py"
+
+
+jobs:
+  clone_job:
+    runs-on: ubuntu-latest
+    steps:
+      - name: clone-step
+        uses: actions/checkout@v4
+
+    
+  
+   
