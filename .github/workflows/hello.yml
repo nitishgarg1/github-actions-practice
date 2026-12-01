@@ -1,6 +1,7 @@
 name: hello
 on:
- workflow_dispatch:
+ push:
+   paths: "*.py"
 
 jobs:
    first_job:
